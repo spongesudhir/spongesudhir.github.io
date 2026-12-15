@@ -1,0 +1,13 @@
+---
+layout: default
+title: Writing
+---
+<header class="intro">
+  <h1>Writing</h1>
+</header>
+{% for post in site.posts %}
+<section>
+  <h2>{{ post.date | date: "%B %-d, %Y" }}</h2>
+  <p><a href="{{ post.url | relative_url }}">{{ post.title }}</a></p>
+</section>
+{% endfor %}

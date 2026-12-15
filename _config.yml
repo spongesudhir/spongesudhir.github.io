@@ -1,0 +1,33 @@
+# Site settings — edit these first.
+title: Sanjay Sudhir
+author: Sanjay Sudhir
+role: Chief Strategy Officer
+org: Lawndale Christian Legal Center
+org_short: LCLC
+org_url: https://www.lclc.net
+description: >-
+  Sanjay Sudhir, Chief Strategy Officer at Lawndale Christian Legal Center.
+
+# Photo for the menu (square image)
+photo: /assets/img/profile.jpg
+
+# Contact
+email: ssudhir@lclc.net
+linkedin: https://www.linkedin.com/in/sanjay-sudhir-2360b523/
+
+url: ""            # after you buy a domain, e.g. "https://www.yourname.com"
+baseurl: ""        # leave empty
+
+# Build settings (supported by GitHub Pages — don't change)
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /writing/:year/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

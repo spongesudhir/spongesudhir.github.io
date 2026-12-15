@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<header class="intro">
+  <h1>{{ site.title }}</h1>
+  <p class="role">{{ site.role }}<br>{{ site.org }}</p>
+</header>
+
+<section>
+  <p class="blurb">I am fascinated by the tools we use to study and improve economic opportunity: the programs, data, policies, and institutions that put ideas into practice. The interest is personal. As an immigrant child moving between two worlds, I saw how much the circumstances of your birth unlock. Even in the country my family moved to for its promise, the barriers and launchpads you meet depend largely on a starting point you never chose. I have followed that interest from household credit research at the New York Fed to criminal justice strategy at Lawndale Christian Legal Center.</p>
+</section>
+
+<section>
+  <h2>Current organization</h2>
+  <p><a href="{{ site.org_url }}">{{ site.org }}</a> provides holistic criminal defense and support to young people in North Lawndale, Chicago.</p>
+</section>
+
+<section>
+  <h2>CV</h2>
+  <p><a href="{{ '/cv/' | relative_url }}">My CV is available here.</a></p>
+</section>
+
+<section>
+  <h2>Writing</h2>
+  <ul class="plain">
+    {% for post in site.posts limit:5 %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <ul>
+    <li>Email: {% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% else %}to add{% endif %}</li>
+    <li>LinkedIn: {% if site.linkedin != "" %}<a href="{{ site.linkedin }}">{{ site.linkedin | remove: "https://" | remove: "www." | remove_last: "/" }}</a>{% else %}to add{% endif %}</li>
+  </ul>
+</section>

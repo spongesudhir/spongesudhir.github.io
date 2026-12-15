@@ -1,0 +1,14 @@
+<aside class="side">
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/cv/' | relative_url }}">CV</a>
+    <a href="{{ site.posts.first.url | relative_url }}">Writing</a>
+    <a href="{{ site.org_url }}">{{ site.org_short }}</a>
+    <a href="{{ '/#contact' | relative_url }}">Contact</a>
+  </nav>
+  {% if site.photo != "" %}
+  <img class="photo" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.author }}">
+  {% else %}
+  <div class="photo empty" role="img" aria-label="Photo placeholder"><span>{{ site.author | slice: 0 }}</span></div>
+  {% endif %}
+</aside>
